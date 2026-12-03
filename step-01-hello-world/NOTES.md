@@ -24,4 +24,6 @@ A minimal remote MCP server on Cloudflare Workers with two tools: `greet` and `g
 
 ## Status
 - Deployed and reachable (browser shows a JSON-RPC "Method not allowed" for GET, which is expected).
-- Not done yet: Vitest concurrency test, connecting from Claude and ChatGPT, screenshots.
+- Works in Claude (custom connector, no sign-in): `greet` called successfully, see claude.png.
+- Works in ChatGPT (custom MCP server, no authentication): `greet` called successfully, see chatgpt.png.
+- Not done yet: Vitest concurrency test (build instruction 5).
